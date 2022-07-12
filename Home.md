@@ -1,4 +1,4 @@
-sudo su
+``sudo su
 yum install phpmyadmin mysql httpd php mariadb-server
 systemctl enable mariadb
 systemctl enable httpd
@@ -10,4 +10,4 @@ sed -i 's/Allow from 127.0.0.1/Allow from All/' /etc/httpd/conf.d/phpMyAdmin.con
 sed -i '/Allow from ::1/d' /etc/httpd/conf.d/phpMyAdmin.conf
 sed -i '/Require ip ::1/d' /etc/httpd/conf.d/phpMyAdmin.conf
 systemctl restart httpd
-mysqladmin -u root password 'P@ssw0rd1'
+mysqladmin -u root password 'banco12345'``
